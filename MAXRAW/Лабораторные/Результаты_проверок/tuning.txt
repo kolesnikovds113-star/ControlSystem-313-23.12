@@ -1,0 +1,12 @@
+COALESCE OK {'rx-usecs': '0', 'tx-usecs': '0'}
+GOVERNOR performance
+RESTORE COALESCE OK
+RESTORE GOVERNOR OK
+...EEE TX LPI OFF (no explicit advertisement change)
+RESTORE EEE TX LPI OK
+.....RESTORE COALESCE FAILED interface MAC changed
+..
+----------------------------------------------------------------------
+Ran 10 tests in 0.014s
+
+OK

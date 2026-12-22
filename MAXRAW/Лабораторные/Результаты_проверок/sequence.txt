@@ -1,0 +1,169 @@
+UNIX_SIMULATION (not AF_PACKET) order=sequential
+META run=533859328 nodes=3 id=1 seconds=1 size=1000 local=0 capacity=33554432 order=sequential
+WORK_ROUNDS 1
+READY node 1
+MEASURED_SECONDS 1.002123 | TARGET 1 | DURATION_OK
+VALID_FINISHED_AFTER_WINDOW 1
+CONTROL_DATAGRAMS 0
+ORDER_ERRORS 0 | WORK_DIGEST 12696657225165446175
+GOAL_120_LATE_VALID 124 | DEADLINE_200_LATE_VALID 124
+LAST_FROM_3_US 693.352000 2899.618331 4997.915000
+FIRST_2_US 5.007000 1621.581629 4996.443000 | N 124
+DELTA_2_TO_3_US 0.461000 1278.036702 4984.315000 | N 124
+INCOMPLETE_OR_INVALID 95 | NOT_SENT 0 | ON_TIME_LOCAL 0 | LATE_LOCAL 124
+DATA_DATAGRAMS 219 | LOCAL_LATE_VALID 124
+ATTEMPTS 219 | SENT 219 | VALID 124 | FAILED 219
+Metric MIN AVG MAX (us)
+send 3.305000 15.352290 169.142000
+exchange 693.452000 2899.932226 4998.396000
+processing 0.160000 0.971798 12.148000
+cycle 693.612000 2900.904024 4999.287000
+UNIX_SIMULATION (not AF_PACKET) order=sequential
+META run=533859328 nodes=3 id=2 seconds=1 size=1000 local=0 capacity=33554432 order=sequential
+WORK_ROUNDS 1
+READY node 2
+STOP RECEIVED | rows 219
+CONTROL_DATAGRAMS 0
+ORDER_ERRORS 0 | WORK_DIGEST 9569111181324377005
+GOAL_120_LATE_VALID 115 | DEADLINE_200_LATE_VALID 110
+WAIT_PRIOR_US 0.04 0.36624 10.285 | N 200
+INCOMPLETE_OR_INVALID 19 | NOT_SENT 0 | ON_TIME_LOCAL 90 | LATE_LOCAL 110
+DATA_DATAGRAMS 219 | LOCAL_LATE_VALID 110
+ATTEMPTS 219 | SENT 219 | VALID 200 | FAILED 19
+Metric MIN AVG MAX (us)
+send 2.984 89.0558 4238.85
+exchange 8.252 1545.96 9034.7
+processing 0.16 0.735205 1.642
+cycle 8.523 1546.69 9035.89
+UNIX_SIMULATION (not AF_PACKET) order=sequential
+META run=533859328 nodes=3 id=3 seconds=1 size=1000 local=0 capacity=33554432 order=sequential
+WORK_ROUNDS 1
+READY node 3
+STOP RECEIVED | rows 219
+CONTROL_DATAGRAMS 0
+ORDER_ERRORS 0 | WORK_DIGEST 5435881627429371679
+GOAL_120_LATE_VALID 119 | DEADLINE_200_LATE_VALID 116
+WAIT_PRIOR_US 0.511 1277.09 6190.49 | N 210
+INCOMPLETE_OR_INVALID 9 | NOT_SENT 9 | ON_TIME_LOCAL 94 | LATE_LOCAL 116
+DATA_DATAGRAMS 210 | LOCAL_LATE_VALID 116
+ATTEMPTS 219 | SENT 210 | VALID 210 | FAILED 9
+Metric MIN AVG MAX (us)
+send 3.345 34.0832 2988.11
+exchange 4.187 1311.2 6200.2
+processing 0.14 0.904195 18.357
+cycle 4.347 1312.11 6200.94
+{
+  "attempts": 219,
+  "all_valid": 122,
+  "strict_pass": 0,
+  "goal_120_pass": 0,
+  "all_local_120_pass": 0,
+  "sent_blocks": 648,
+  "master_late_or_invalid": 219,
+  "all_valid_completed_in_window": 121,
+  "strict_completed_in_window": 0,
+  "all_valid_finished_after_window": 1,
+  "strict_finished_after_window": 0,
+  "data_datagrams": 648,
+  "control_datagrams": 0,
+  "order": "sequential",
+  "run": 533859328,
+  "payload_bytes": 1000,
+  "environment": "UNIX simulation",
+  "transport": "AF_UNIX simulation",
+  "duration_seconds": 1,
+  "nodes": 3,
+  "goal_120_pass_all": false,
+  "work_rounds": 1,
+  "functional_pass": false,
+  "strict_pass_all": false,
+  "globally_incomplete_or_invalid": 97,
+  "globally_valid_late_200": 122,
+  "pass_200_percent": 0.0,
+  "late_200_percent_all_attempts": 55.70776255707762,
+  "invalid_percent_all_attempts": 44.29223744292238
+}
+Duration completed; see separate functional and strict timing results.
+RESULTS: results/sim_sequential_GKwzXV
+STRICT TRACE PASS: 26 complete cycles observed
+UNIX_SIMULATION (not AF_PACKET) order=sequential
+META run=297807912 nodes=3 id=1 seconds=1 size=1000 local=0 capacity=33554432 order=sequential
+WORK_ROUNDS 1
+READY node 1
+MEASURED_SECONDS 1.001528 | TARGET 1 | DURATION_OK
+VALID_FINISHED_AFTER_WINDOW 0
+CONTROL_DATAGRAMS 0
+ORDER_ERRORS 0 | WORK_DIGEST 0
+GOAL_120_LATE_VALID 0 | DEADLINE_200_LATE_VALID 0
+INCOMPLETE_OR_INVALID 156 | NOT_SENT 0 | ON_TIME_LOCAL 0 | LATE_LOCAL 0
+DATA_DATAGRAMS 156 | LOCAL_LATE_VALID 0
+ATTEMPTS 156 | SENT 156 | VALID 0 | FAILED 156
+Metric MIN AVG MAX (us)
+UNIX_SIMULATION (not AF_PACKET) order=sequential
+META run=297807912 nodes=3 id=2 seconds=1 size=1000 local=0 capacity=33554432 order=sequential
+WORK_ROUNDS 1
+READY node 2
+STOP RECEIVED | rows 156
+CONTROL_DATAGRAMS 0
+ORDER_ERRORS 0 | WORK_DIGEST 751031558878085800
+GOAL_120_LATE_VALID 83 | DEADLINE_200_LATE_VALID 79
+WAIT_PRIOR_US 0.05 1.09521 25.879 | N 141
+INCOMPLETE_OR_INVALID 15 | NOT_SENT 0 | ON_TIME_LOCAL 62 | LATE_LOCAL 79
+DATA_DATAGRAMS 156 | LOCAL_LATE_VALID 79
+ATTEMPTS 156 | SENT 156 | VALID 141 | FAILED 15
+Metric MIN AVG MAX (us)
+send 3.405 68.6345 2941.22
+exchange 12.518 1320.72 26698
+processing 0.2 1.10301 1.623
+cycle 12.839 1321.82 26699.6
+UNIX_SIMULATION (not AF_PACKET) order=sequential
+META run=297807912 nodes=3 id=3 seconds=1 size=1000 local=0 capacity=33554432 order=sequential
+WORK_ROUNDS 1
+READY node 3
+STOP RECEIVED | rows 156
+CONTROL_DATAGRAMS 0
+ORDER_ERRORS 0 | WORK_DIGEST 10982246341185097905
+GOAL_120_LATE_VALID 65 | DEADLINE_200_LATE_VALID 63
+WAIT_PRIOR_US 0.511 844.038 8312.71 | N 146
+INCOMPLETE_OR_INVALID 10 | NOT_SENT 10 | ON_TIME_LOCAL 83 | LATE_LOCAL 63
+DATA_DATAGRAMS 146 | LOCAL_LATE_VALID 63
+ATTEMPTS 156 | SENT 146 | VALID 146 | FAILED 10
+Metric MIN AVG MAX (us)
+send 1.813 28.3078 2173.32
+exchange 2.344 872.377 8328.51
+processing 0.16 0.932945 1.512
+cycle 2.534 873.31 8329.36
+{
+  "attempts": 156,
+  "all_valid": 0,
+  "strict_pass": 0,
+  "goal_120_pass": 0,
+  "all_local_120_pass": 0,
+  "sent_blocks": 458,
+  "master_late_or_invalid": 156,
+  "all_valid_completed_in_window": 0,
+  "strict_completed_in_window": 0,
+  "all_valid_finished_after_window": 0,
+  "strict_finished_after_window": 0,
+  "data_datagrams": 458,
+  "control_datagrams": 0,
+  "order": "sequential",
+  "run": 297807912,
+  "payload_bytes": 1000,
+  "environment": "UNIX simulation",
+  "transport": "AF_UNIX simulation",
+  "duration_seconds": 1,
+  "nodes": 3,
+  "goal_120_pass_all": false,
+  "work_rounds": 1,
+  "functional_pass": false,
+  "strict_pass_all": false,
+  "globally_incomplete_or_invalid": 156,
+  "globally_valid_late_200": 0,
+  "pass_200_percent": 0.0,
+  "late_200_percent_all_attempts": 0.0,
+  "invalid_percent_all_attempts": 100.0
+}
+Duration completed; see separate functional and strict timing results.
+RESULTS: results/sim_sequential_7l1yqC
+DROP TEST PASS: missing third block never counted as a valid cycle

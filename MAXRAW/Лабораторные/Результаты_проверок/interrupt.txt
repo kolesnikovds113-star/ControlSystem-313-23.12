@@ -1,0 +1,1 @@
+INTERRUPT PASS: master preserves partial evidence; followers receive STOP; never marks duration complete

@@ -1,0 +1,4 @@
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -DCS_RAW network_raw.cpp timed.cpp config.cpp packet.cpp runtime.cpp -o raw_timed
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -DCS_RAW network_raw.cpp main.cpp controller.cpp statistics.cpp config.cpp packet.cpp runtime.cpp -o raw_cycles
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -DCS_RAW network_raw.cpp probe.cpp config.cpp packet.cpp runtime.cpp -o raw_probe
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -DCS_RAW timed.cpp config.cpp packet.cpp runtime.cpp network_sim.cpp -o sim_timed

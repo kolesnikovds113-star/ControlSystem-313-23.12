@@ -1,0 +1,25 @@
+Results: /tmp/maxwork/MAXRAW/results/lab3/check.0ZFB3d
+make: 'raw_cycles' is up to date.
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -I. tests/test_raw.cpp -o test_raw
+./test_raw
+59 RAW framing cases passed
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -I. tests/test_packet.cpp packet.cpp -o test_packet
+./test_packet
+Control frame tests passed
+Packet tests passed (1000/1400/1401/50000 bytes; malformed headers and truncated data)
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -I. tests/test_ring.cpp -o test_ring
+./test_ring
+6 synthetic RX ring frame checks passed
+config 1: PASS (exit 0)
+config 2: PASS (exit 0)
+config 3: PASS (exit 1)
+config 4: PASS (exit 1)
+config 5: PASS (exit 1)
+config 6: PASS (exit 1)
+config 7: PASS (exit 1)
+config 8: PASS (exit 1)
+config 9: PASS (exit 1)
+config 10: PASS (exit 1)
+Debug SIGSEGV: PASS (core disabled for this check only)
+Release crash flag rejected: PASS
+12 checks passed

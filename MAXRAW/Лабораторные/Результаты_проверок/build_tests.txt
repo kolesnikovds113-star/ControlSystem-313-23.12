@@ -1,0 +1,10 @@
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -I. tests/test_raw.cpp -o test_raw
+./test_raw
+59 RAW framing cases passed
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -I. tests/test_packet.cpp packet.cpp -o test_packet
+./test_packet
+Control frame tests passed
+Packet tests passed (1000/1400/1401/50000 bytes; malformed headers and truncated data)
+g++ -std=c++17 -O3 -g -Wall -Wextra -Wpedantic -flto -I. tests/test_ring.cpp -o test_ring
+./test_ring
+6 synthetic RX ring frame checks passed

@@ -1,0 +1,1 @@
+CAPTURE PASS: signal forwarded to child and final output retained
